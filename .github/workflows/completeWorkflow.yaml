@@ -44,16 +44,20 @@ jobs:
           -Dsonar.qualitygate.wait=true
 
       - name: Login no Docker Hub
-        uses: docker/login-action@v4
+        uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
         with:
           username: ${{ secrets.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
 
       - name: Construir imagem Docker
-        run: docker build -t ${{ secrets.DOCKERHUB_USERNAME }}/battleship-game:latest .
+        env:
+          DOCKER_USER: ${{ secrets.DOCKERHUB_USERNAME }}
+        run: docker build -t "$DOCKER_USER/battleship-game:latest" .
 
       - name: Publicar imagem
-        run: docker push ${{ secrets.DOCKERHUB_USERNAME }}/battleship-game:latest
+        env:
+          DOCKER_USER: ${{ secrets.DOCKERHUB_USERNAME }}
+        run: docker push "$DOCKER_USER/battleship-game:latest"
 
       - name: Gerar documentacao
         run: |
