@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discoveries Battleship Game</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.6; background: #f3f6f9; color: #1f2933; }
+    header { background: #0b3c5d; color: #fff; text-align: center; padding: 2.5rem 1rem; }
+    nav a { display: inline-block; margin: .3rem; padding: .5rem 1rem; border-radius: 6px; background: #fff; color: #0b3c5d; text-decoration: none; font-weight: 600; }
+    main { max-width: 800px; margin: 0 auto; padding: 1rem; }
+    section { background: #fff; border-radius: 10px; padding: 1rem 1.5rem; margin-bottom: 1rem; }
+    h2 { color: #0b3c5d; }
+    .tabela { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border-bottom: 1px solid #d9e2ec; padding: .5rem; text-align: left; }
+    pre { background: #1f2933; color: #fff; padding: 1rem; border-radius: 6px; overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>⛵ Discoveries Battleship Game</h1>
+    <p>Grupo GrupoTP05_LEI-9</p>
+    <nav>
+      <a href="site/index.html">Relatórios Maven</a>
+      <a href="apidocs/index.html">Javadoc</a>
+      <a href="https://github.com/LEI-110582/DiscoveriesBattleshipGame">GitHub</a>
+      <a href="https://hub.docker.com/r/lei110582/battleship-game">Docker Hub</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Equipa</h2>
+      <div class="tabela">
+        <table>
+          <tr><th>Nº</th><th>Nome</th><th>Curso</th><th>GitHub</th></tr>
+          <tr><td>110582</td><td>Miguel Passos (Alpha)</td><td>LEI</td><td><a href="https://github.com/LEI-110582">LEI-110582</a></td></tr>
+          <tr><td>110582</td><td>Miguel Passos (Beta)</td><td>LEI</td><td><a href="https://github.com/IGE-110582">IGE-110582</a></td></tr>
+          <tr><td>110582</td><td>Miguel Passos (Omega)</td><td>LEI</td><td><a href="https://github.com/mst3ps">mst3ps</a></td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Frota</h2>
+      <p>Cada jogador tem uma frota de <strong>11 navios</strong>, com nomes da época dos Descobrimentos.</p>
+      <div class="tabela">
+        <table>
+          <tr><th>Descobrimentos</th><th>Batalha Naval atual</th><th>English</th><th>Dimensão</th><th>Nº</th></tr>
+          <tr><td>Galeão</td><td>Porta-aviões</td><td>Galleon</td><td>5</td><td>1</td></tr>
+          <tr><td>Fragata</td><td>Navio de 4 canhões</td><td>Frigate</td><td>4</td><td>1</td></tr>
+          <tr><td>Nau</td><td>Navio de 3 canhões</td><td>Carrack</td><td>3</td><td>2</td></tr>
+          <tr><td>Caravela</td><td>Navio de 2 canhões</td><td>Caravel</td><td>2</td><td>3</td></tr>
+          <tr><td>Barca</td><td>Submarino</td><td>Barge</td><td>1</td><td>4</td></tr>
+        </table>
+      </div>
+      <p>A dimensão é o número de quadrados que o navio ocupa na grelha.</p>
+    </section>
+
+    <section>
+      <h2>Regras do jogo</h2>
+      <ol>
+        <li>Cada jogador tem duas grelhas de 10x10: o seu mar e o mar do adversário.</li>
+        <li>Os navios são posicionados na horizontal ou vertical, sem o adversário os ver.</li>
+        <li>Os navios não se podem tocar, mas podem encostar à borda.</li>
+        <li>Depois de posicionados, os jogadores jogam à vez.</li>
+        <li>Em cada jogada são feitos 3 tiros, indicando linha e coluna.</li>
+        <li>O adversário indica em que tipo de navio se acertou e que tiros caíram na água.</li>
+        <li>Cada jogador regista os resultados e identifica os navios afundados.</li>
+        <li>Ganha quem afundar primeiro toda a frota adversária.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Jogar com Docker</h2>
+      <pre>docker run --rm -it lei110582/battleship-game:latest</pre>
+    </section>
+
+    <section>
+      <h2>Para saber mais</h2>
+      <ul>
+        <li><a href="https://pt.wikipedia.org/wiki/Caravela">Caravela</a></li>
+        <li><a href="https://pt.wikipedia.org/wiki/Nau">Nau</a></li>
+        <li><a href="https://pt.wikipedia.org/wiki/Gale%C3%A3o">Galeão</a></li>
+        <li><a href="https://pt.wikipedia.org/wiki/Batalha_naval_(jogo)">Batalha Naval</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
